@@ -40,17 +40,17 @@
     "url": "https://matrix.e4t.top",
     "icon": "https://icons.duckduckgo.com/ip3/matrix.e4t.top.ico",
     "slug": "matrix",
-    "status": "down",
-    "uptime": "88.60%",
-    "uptimeDay": "75.85%",
+    "status": "up",
+    "uptime": "87.80%",
+    "uptimeDay": "33.87%",
     "uptimeWeek": "83.29%",
-    "uptimeMonth": "82.75%",
-    "uptimeYear": "88.60%",
-    "time": 333,
-    "timeDay": 35,
-    "timeWeek": 165,
-    "timeMonth": 285,
-    "timeYear": 333,
+    "uptimeMonth": "81.37%",
+    "uptimeYear": "87.80%",
+    "time": 336,
+    "timeDay": 202,
+    "timeWeek": 198,
+    "timeMonth": 292,
+    "timeYear": 336,
     "dailyMinutesDown": {
       "2026-12-03": 660,
       "2026-12-02": 1440,
@@ -60,7 +60,8 @@
       "2026-12-05": 1440,
       "2026-12-04": 43,
       "2026-12-11": 610,
-      "2026-12-12": 348
+      "2026-12-13": 41,
+      "2026-12-12": 911
     }
   },
   {
