@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/e4t.top.ico",
     "slug": "main-website",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.90%",
+    "uptimeDay": "93.62%",
+    "uptimeWeek": "99.09%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.90%",
     "time": 523,
     "timeDay": 364,
     "timeWeek": 442,
-    "timeMonth": 498,
+    "timeMonth": 503,
     "timeYear": 523,
     "dailyMinutesDown": {
-      "2026-12-28": 2
+      "2026-12-28": 92
     }
   },
   {
@@ -25,18 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/e4t.top.ico",
     "slug": "topshort",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.90%",
+    "uptimeDay": "93.63%",
+    "uptimeWeek": "99.09%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.90%",
     "time": 227,
     "timeDay": 216,
     "timeWeek": 187,
-    "timeMonth": 177,
+    "timeMonth": 181,
     "timeYear": 227,
     "dailyMinutesDown": {
-      "2026-12-28": 1
+      "2026-12-28": 92
     }
   },
   {
@@ -45,15 +45,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/matrix.e4t.top.ico",
     "slug": "matrix",
     "status": "down",
-    "uptime": "90.80%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "81.37%",
-    "uptimeYear": "90.80%",
+    "uptime": "90.71%",
+    "uptimeDay": "93.65%",
+    "uptimeWeek": "99.09%",
+    "uptimeMonth": "81.17%",
+    "uptimeYear": "90.71%",
     "time": 365,
     "timeDay": 525,
     "timeWeek": 548,
-    "timeMonth": 312,
+    "timeMonth": 319,
     "timeYear": 365,
     "dailyMinutesDown": {
       "2026-12-03": 660,
@@ -66,7 +66,7 @@
       "2026-12-11": 610,
       "2026-12-13": 41,
       "2026-12-12": 911,
-      "2026-12-28": 1
+      "2026-12-28": 91
     }
   },
   {
@@ -75,20 +75,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/jellyfin.e4t.top.ico",
     "slug": "jellyfin",
     "status": "down",
-    "uptime": "99.45%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.45%",
+    "uptime": "99.35%",
+    "uptimeDay": "93.67%",
+    "uptimeWeek": "99.10%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.35%",
     "time": 886,
     "timeDay": 829,
     "timeWeek": 944,
-    "timeMonth": 995,
+    "timeMonth": 1002,
     "timeYear": 886,
     "dailyMinutesDown": {
       "2026-11-17": 17,
       "2026-11-16": 469,
-      "2026-12-28": 1
+      "2026-12-28": 91
     }
   },
   {
@@ -97,18 +97,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/4get.e4t.top.ico",
     "slug": "4get",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.90%",
+    "uptimeDay": "93.68%",
+    "uptimeWeek": "99.10%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.90%",
     "time": 268,
     "timeDay": 223,
     "timeWeek": 209,
-    "timeMonth": 298,
+    "timeMonth": 304,
     "timeYear": 268,
     "dailyMinutesDown": {
-      "2026-12-28": 1
+      "2026-12-28": 91
     }
   },
   {
@@ -117,19 +117,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/nextcloud.e4t.top.ico",
     "slug": "nextcloud",
     "status": "down",
-    "uptime": "99.54%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "95.98%",
-    "uptimeMonth": "99.07%",
-    "uptimeYear": "99.54%",
+    "uptime": "99.44%",
+    "uptimeDay": "93.70%",
+    "uptimeWeek": "95.08%",
+    "uptimeMonth": "98.87%",
+    "uptimeYear": "99.44%",
     "time": 1185,
     "timeDay": 1043,
     "timeWeek": 1076,
-    "timeMonth": 1299,
+    "timeMonth": 1306,
     "timeYear": 1185,
     "dailyMinutesDown": {
       "2026-12-24": 405,
-      "2026-12-28": 0
+      "2026-12-28": 91
     }
   },
   {
@@ -138,18 +138,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/telemetry.e4t.top.ico",
     "slug": "telemetry",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.90%",
+    "uptimeDay": "93.72%",
+    "uptimeWeek": "99.10%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.90%",
     "time": 258,
     "timeDay": 387,
     "timeWeek": 287,
-    "timeMonth": 255,
+    "timeMonth": 261,
     "timeYear": 258,
     "dailyMinutesDown": {
-      "2026-12-28": 0
+      "2026-12-28": 90
     }
   }
 ]
